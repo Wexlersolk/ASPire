@@ -18,26 +18,42 @@ import { renderContacts } from './components/contacts.js';
 import { renderFooter } from './components/footer.js';
 import { initDonateModal, openDonateModal } from './components/modal.js';
 
-// Prevent browser from restoring middle scroll position on reload
-if ('scrollRestoration' in history) {
-  history.scrollRestoration = 'manual';
+// Force immediate scroll reset to (0,0)
+function forceScrollTop() {
+  if ('scrollRestoration' in history) {
+    history.scrollRestoration = 'manual';
+  }
+  window.scrollTo(0, 0);
+  document.documentElement.scrollTop = 0;
+  document.body.scrollTop = 0;
 }
-window.scrollTo(0, 0);
+
+forceScrollTop();
 
 // Global state
 let currentLang = localStorage.getItem('aspire_lang') || 'ua';
 
 document.addEventListener('DOMContentLoaded', () => {
-  window.scrollTo(0, 0);
+  forceScrollTop();
   renderApp();
 
-  // Hide preloader smoothly after render
+  // Ensure scroll is forced at top after layout renders
+  requestAnimationFrame(() => {
+    forceScrollTop();
+  });
+
+  // Hide preloader smoothly after render & re-force scroll top
   setTimeout(() => {
     const preloader = document.getElementById('preloader');
     if (preloader) {
       preloader.classList.add('hidden');
     }
-  }, 350);
+    forceScrollTop();
+  }, 300);
+});
+
+window.addEventListener('load', () => {
+  forceScrollTop();
 });
 
 function renderApp() {
