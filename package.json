@@ -1,12 +1,13 @@
 {
-  "name": "portugese",
-  "version": "0.0.0",
+  "name": "aspire",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --port 8080 --host",
+    "start": "vite --port 8080 --host",
     "build": "vite build",
-    "preview": "vite preview",
+    "preview": "vite preview --port 8080 --host",
     "test": "vitest run"
   },
   "devDependencies": {
