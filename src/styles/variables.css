@@ -1,0 +1,39 @@
+/* ==========================================================================
+   ASPire Brand Design System - CSS Variables & Tokens
+   Official Palette from ui/colorscheme.md
+   ========================================================================== */
+
+:root {
+  /* Brand Primary Colors */
+  --color-forest-green: #21523E;
+  --color-golden-yellow: #F7BD3E;
+  --color-golden-hover: #e5ab2b;
+
+  /* Typography & Structure Colors */
+  --color-navy-blue: #0A2045;
+  --color-charcoal-gray: #3F4748;
+
+  /* Background & Accent Colors */
+  --color-bg-white: #FFFFFF;
+  --color-bg-light: #F4F6F7;
+  --color-mint-green: #D2F2E4;
+  --color-light-yellow: #FDF3D4;
+  --color-sky-blue: #C5E0F4;
+  --color-border: #e2e8e5;
+
+  /* Fonts */
+  --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Wide Screen Layout Boundaries */
+  --max-width-container: 1440px;
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --shadow-sm: 0 2px 10px rgba(10, 32, 69, 0.05);
+  --shadow-md: 0 8px 30px rgba(10, 32, 69, 0.08);
+  --shadow-lg: 0 16px 40px rgba(10, 32, 69, 0.12);
+}
