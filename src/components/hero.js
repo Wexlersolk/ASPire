@@ -1,8 +1,8 @@
 /**
- * Hero Component
+ * Hero Component - East SOS Style Layout
  */
 
-import heroImg from '../assets/hero_farmer_tech.jpg';
+import teamImg from '../assets/community_farmers.jpg';
 
 export function renderHero(dict, onOpenModal) {
   const container = document.getElementById('hero-root');
@@ -11,19 +11,19 @@ export function renderHero(dict, onOpenModal) {
   const h = dict.hero;
 
   container.innerHTML = `
-    <section class="hero-section">
+    <section class="hero-section" id="top-hero">
       <div class="container hero-grid">
-        <div>
+        <div class="hero-left-content">
           <span class="section-badge">${h.badge}</span>
           <h1 class="hero-title">${h.title}</h1>
           <p class="hero-subtitle">${h.subtitle}</p>
           <div class="hero-actions">
-            <button class="btn btn-golden" id="hero-donate-btn">${h.btnSupport}</button>
+            <button class="btn btn-golden" id="hero-donate-btn">${h.btnDonate}</button>
             <a href="#about" class="btn btn-outline">${h.btnLearnMore}</a>
           </div>
         </div>
         <div class="hero-img-wrap">
-          <img src="${heroImg}" alt="${h.title}" />
+          <img src="${teamImg}" alt="Команда та громада ASPire" />
         </div>
       </div>
     </section>

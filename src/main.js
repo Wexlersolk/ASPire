@@ -18,24 +18,39 @@ import { renderContacts } from './components/contacts.js';
 import { renderFooter } from './components/footer.js';
 import { initDonateModal, openDonateModal } from './components/modal.js';
 
+// Prevent browser from restoring middle scroll position on reload
+if ('scrollRestoration' in history) {
+  history.scrollRestoration = 'manual';
+}
+window.scrollTo(0, 0);
+
 // Global state
 let currentLang = localStorage.getItem('aspire_lang') || 'ua';
 
 document.addEventListener('DOMContentLoaded', () => {
+  window.scrollTo(0, 0);
   renderApp();
+
+  // Hide preloader smoothly after render
+  setTimeout(() => {
+    const preloader = document.getElementById('preloader');
+    if (preloader) {
+      preloader.classList.add('hidden');
+    }
+  }, 350);
 });
 
 function renderApp() {
   const dict = contentData[currentLang] || contentData.ua;
 
-  // 1. Render Header (with logo_1.jpg, strictly 4 nav links, language switcher pill, NO support button)
+  // 1. Render Header (fixed top, logo_1.jpg, strictly 4 nav links, UA|EN switcher)
   renderHeader(currentLang, (newLang) => {
     currentLang = newLang;
     localStorage.setItem('aspire_lang', currentLang);
     renderApp();
   });
 
-  // 2. Render Hero (wide layout, CTA opens support modal)
+  // 2. Render Hero (East SOS style: introduction left, team image right)
   renderHero(dict, openDonateModal);
 
   // 3. Render Stats strip

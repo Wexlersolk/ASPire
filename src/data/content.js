@@ -12,10 +12,11 @@ export const contentData = {
     ],
 
     hero: {
-      badge: 'Благодійний фонд',
-      title: 'Відновлюємо аграрне майбутнє України разом',
-      subtitle: 'Благодійний фонд «ASPire» надає системну гуманітарну допомогу малим фермерським господарствам, відновлює системи зрошення та впроваджує сталі агротехнології.',
-      btnSupport: 'Підтримати фонд',
+      badge: 'Агро Платформа ASPire',
+      title: 'Підтримка аграріїв та розвиток сільських громад України',
+      subtitle: 'Благодійний фонд «ASPire» об’єднує фермерів, агрономів та міжнародних партнерів для гуманітарної допомоги насінням, відновлення зрошення та захисту продовольчої безпеки.',
+      btnSupport: 'Потрібна допомога',
+      btnDonate: 'Підтримати фонд',
       btnLearnMore: 'Про нас'
     },
 
@@ -29,7 +30,7 @@ export const contentData = {
     about: {
       badge: 'Про організацію',
       title: 'Хто ми та за що боремося',
-      desc: '«ASPire» — це неприбуткова організація, створена для підтримки аграріїв, малого сільського бізнесу та сільських громад. Ми працюємо над подоланням наслідків криз, відновленням родючості земель та забезпеченням продовольчої безпеки.',
+      desc: '«ASPire» (Agro Solutions Platform) — неприбуткова організація, заснована для системної допомоги фермерським господарствам України. Ми надаємо ресурси, консультації та обладнання для збереження стабільності аграрного сектору.',
       points: [
         'Пряма адресна допомога малим господарствам',
         'Прозоре використання кожного благодійного внеску',
@@ -144,10 +145,11 @@ export const contentData = {
     ],
 
     hero: {
-      badge: 'Charity Foundation',
-      title: 'Restoring Ukraine\'s Agricultural Future Together',
-      subtitle: 'ASPire Charitable Foundation provides humanitarian assistance to small farms, restores irrigation systems, and implements sustainable agricultural tech.',
-      btnSupport: 'Support Foundation',
+      badge: 'ASPire Agro Platform',
+      title: 'Supporting Farmers & Rural Communities of Ukraine',
+      subtitle: 'ASPire Foundation unites farmers, agronomists, and international partners to deliver emergency seed assistance, irrigation rehabilitation, and food security.',
+      btnSupport: 'Need Assistance',
+      btnDonate: 'Support Foundation',
       btnLearnMore: 'About Us'
     },
 
@@ -161,7 +163,7 @@ export const contentData = {
     about: {
       badge: 'About Organization',
       title: 'Who We Are & What We Stand For',
-      desc: 'ASPire is a non-profit organization dedicated to empowering farmers, rural small businesses, and agricultural communities. We work to overcome crises, rebuild soil health, and secure sustainable food systems.',
+      desc: 'ASPire (Agro Solutions Platform) is a non-profit organization dedicated to empowering Ukrainian farmers. We deliver direct field aid, technical tools, and infrastructure support.',
       points: [
         'Direct targeted aid to family farms and smallholders',
         'Transparent tracking of every charitable contribution',
