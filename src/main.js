@@ -155,7 +155,7 @@ function renderApp() {
     renderAbout(dict.about, false, navigateTo);
     renderDirections(dict.directions, false, navigateTo);
     renderProjects(dict.projects, false, navigateTo);
-    renderReports(currentLang);
+    reportsRoot.innerHTML = '';
     renderPartners(currentLang);
     renderContacts(dict.contacts, false);
   }

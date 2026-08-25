@@ -38,27 +38,18 @@ export function renderFooter(navLinks, rights, onNavigate) {
                   </a>
                 </li>
               `).join('')}
-              <li><a href="/about" data-path="/about">Звітність та Аудит</a></li>
             </ul>
           </div>
 
           <div class="footer-col-contacts">
-            <h4 class="footer-col-title">Контакти та Гаряча лінія</h4>
+            <h4 class="footer-col-title">Контакти</h4>
             <div class="footer-contact-item">
-              <span class="footer-contact-label">Гаряча лінія:</span>
-              <a href="tel:+380445550199" class="footer-contact-val">+380 (44) 555-01-99</a>
-            </div>
-            <div class="footer-contact-item">
-              <span class="footer-contact-label">Мобільний:</span>
-              <a href="tel:+380997104872" class="footer-contact-val">+380 (99) 710-48-72</a>
+              <span class="footer-contact-label">Телефон:</span>
+              <a href="tel:+380675055627" class="footer-contact-val">+380 67 505 5627, +380 50 5726990</a>
             </div>
             <div class="footer-contact-item">
               <span class="footer-contact-label">Email:</span>
-              <a href="mailto:info@aspire-foundation.org" class="footer-contact-val">info@aspire-foundation.org</a>
-            </div>
-            <div class="footer-contact-item">
-              <span class="footer-contact-label">Адреса офісу:</span>
-              <span class="footer-contact-val">м. Київ, вул. Аграрна 14</span>
+              <a href="mailto:agrosplatform@gmail.com" class="footer-contact-val">agrosplatform@gmail.com</a>
             </div>
           </div>
         </div>

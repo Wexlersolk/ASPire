@@ -22,25 +22,21 @@ export function renderContacts(contacts, isPage = false) {
         <div class="container" style="max-width: 800px; margin: 0 auto;">
           <div class="contact-info-block" style="text-align: center;">
             <div style="margin-bottom: 40px;">
-              <h2 class="section-title-lg">Наші реквізити та адреса</h2>
+              <h2 class="section-title-lg">Наші реквізити та контакти</h2>
               <p class="section-desc" style="margin: 0 auto;">
                 Зв'яжіться з нашими експертами для консультацій щодо євроінтеграції, впровадження реформ або міжнародного партнерства.
               </p>
             </div>
 
-            <div class="contact-info-item" style="margin-bottom: 24px;">
+            <div class="contact-info-item" style="margin-bottom: 32px;">
               <div class="contact-info-label">${c.phoneLabel}</div>
               <div class="contact-info-val">
                 ${c.phoneVal.split(',').map(p => `<a href="tel:${p.replace(/[^0-9+]/g, '')}">${p.trim()}</a>`).join(', ')}
               </div>
             </div>
-            <div class="contact-info-item" style="margin-bottom: 24px;">
+            <div class="contact-info-item">
               <div class="contact-info-label">${c.emailLabel}</div>
               <div class="contact-info-val"><a href="mailto:${c.emailVal}">${c.emailVal}</a></div>
-            </div>
-            <div class="contact-info-item">
-              <div class="contact-info-label">${c.addressLabel}</div>
-              <div class="contact-info-val">${c.addressVal}</div>
             </div>
           </div>
         </div>
@@ -57,19 +53,15 @@ export function renderContacts(contacts, isPage = false) {
               <p class="section-desc" style="margin: 0 auto;">${c.desc}</p>
             </div>
 
-            <div class="contact-info-item" style="margin-bottom: 24px;">
+            <div class="contact-info-item" style="margin-bottom: 32px;">
               <div class="contact-info-label">${c.phoneLabel}</div>
               <div class="contact-info-val">
                 ${c.phoneVal.split(',').map(p => `<a href="tel:${p.replace(/[^0-9+]/g, '')}">${p.trim()}</a>`).join(', ')}
               </div>
             </div>
-            <div class="contact-info-item" style="margin-bottom: 24px;">
+            <div class="contact-info-item">
               <div class="contact-info-label">${c.emailLabel}</div>
               <div class="contact-info-val"><a href="mailto:${c.emailVal}">${c.emailVal}</a></div>
-            </div>
-            <div class="contact-info-item">
-              <div class="contact-info-label">${c.addressLabel}</div>
-              <div class="contact-info-val">${c.addressVal}</div>
             </div>
           </div>
         </div>

@@ -37,7 +37,7 @@ export function renderAbout(about, isPage = false, onNavigate) {
               </ul>
             </div>
             <div class="about-img-wrap">
-              <img src="${communityImg}" alt="${about.title}" />
+              <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=1200" alt="${about.title}" style="border-radius: 20px; object-fit: cover; height: 100%;" />
             </div>
           </div>
 
@@ -95,7 +95,7 @@ export function renderAbout(about, isPage = false, onNavigate) {
               </div>
             </div>
             <div class="about-img-wrap">
-              <img src="${communityImg}" alt="${about.title}" />
+              <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=1200" alt="${about.title}" style="border-radius: 20px; object-fit: cover; height: 100%;" />
             </div>
           </div>
         </div>

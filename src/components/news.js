@@ -3,9 +3,9 @@
  * Authentic NGO news grid with publication dates, categories, photos, and links
  */
 
-import newsImg1 from '../assets/community_farmers.jpg';
-import newsImg2 from '../assets/soil_testing_lab.jpg';
-import newsImg3 from '../assets/drone_agri_mapping.jpg';
+const newsImg1 = 'https://images.unsplash.com/photo-1592982537447-6f296d926316?auto=format&fit=crop&q=80&w=800';
+const newsImg2 = 'https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&q=80&w=800';
+const newsImg3 = 'https://images.unsplash.com/photo-1574943320219-553eb213f72d?auto=format&fit=crop&q=80&w=800';
 
 export function renderNews(lang, onNavigate) {
   const container = document.getElementById('news-root');

@@ -19,7 +19,7 @@
 
 html {
   scroll-behavior: smooth;
-  font-size: 16px;
+  font-size: 19px;
 }
 
 body {
@@ -83,7 +83,7 @@ a {
 ———————————————————————————— */
 .section-label {
   display: inline-block;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -92,7 +92,7 @@ a {
 }
 
 .section-title-xl {
-  font-size: 52px;
+  font-size: 54px;
   font-weight: 800;
   color: #0a0a0a;
   line-height: 1.1;
@@ -101,7 +101,7 @@ a {
 }
 
 .section-title-lg {
-  font-size: 40px;
+  font-size: 42px;
   font-weight: 800;
   color: #0a0a0a;
   line-height: 1.15;
@@ -110,7 +110,7 @@ a {
 }
 
 .section-title-md {
-  font-size: 28px;
+  font-size: 30px;
   font-weight: 800;
   color: #0a0a0a;
   line-height: 1.2;
@@ -118,7 +118,7 @@ a {
 }
 
 .section-lead {
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 400;
   color: #3a3a3a;
   line-height: 1.6;
@@ -184,7 +184,7 @@ a {
 .top-utility-bar {
   background: #0a0a0a;
   color: #9e9e9e;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
   height: 44px;
   display: flex;
@@ -210,12 +210,12 @@ a {
 }
 .hotline-label {
   color: #646464;
-  font-size: 13px;
+  font-size: 14px;
 }
 .phone-link {
   color: #fff;
   font-weight: 700;
-  font-size: 13px;
+  font-size: 14px;
   transition: color 0.2s;
 }
 .phone-link:hover {
@@ -293,17 +293,25 @@ a {
 }
 
 /* ————————————————————————————
-   MAIN HEADER
+   STICKY HEADER CONTAINER (Top Utility Bar + Navigation Header)
 ———————————————————————————— */
-.site-header {
+.sticky-header-container {
   position: sticky;
   top: 0;
   left: 0;
   width: 100%;
   z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+
+/* ————————————————————————————
+   MAIN HEADER
+———————————————————————————— */
+.site-header {
+  position: relative;
+  width: 100%;
   background: #fff;
   border-bottom: 1px solid #ebebeb;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.04), 0 4px 32px rgba(0,0,0,0.03);
 }
 
 .header-flex {
@@ -331,14 +339,14 @@ a {
   line-height: 1.2;
 }
 .brand-name {
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 800;
   color: #0a0a0a;
   letter-spacing: 0.02em;
   text-transform: uppercase;
 }
 .brand-sub {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   color: #21523E;
   letter-spacing: 0.01em;
@@ -355,8 +363,8 @@ a {
   list-style: none;
 }
 .nav-link-item {
-  font-size: 15px;
-  font-weight: 600;
+  font-size: 17px;
+  font-weight: 700;
   color: #0a0a0a;
   text-decoration: none;
   padding-bottom: 4px;
@@ -387,7 +395,7 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -402,7 +410,7 @@ a {
   flex-shrink: 0;
 }
 .hero-title-ngo {
-  font-size: 52px;
+  font-size: 54px;
   font-weight: 800;
   color: #0a0a0a;
   line-height: 1.1;
@@ -410,8 +418,8 @@ a {
   margin-bottom: 20px;
 }
 .hero-subtitle-ngo {
-  font-size: 17px;
-  color: #646464;
+  font-size: 21px;
+  color: #4a4a4a;
   line-height: 1.65;
   margin-bottom: 36px;
   font-weight: 400;
@@ -449,17 +457,17 @@ a {
   gap: 16px;
 }
 .hero-badge-val {
-  font-size: 36px;
+  font-size: 38px;
   font-weight: 800;
   color: #F7BD3E;
   line-height: 1;
   white-space: nowrap;
 }
 .hero-badge-txt {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
   line-height: 1.35;
-  color: #d1d1d1;
+  color: #e1e1e1;
 }
 
 /* ————————————————————————————
@@ -471,7 +479,7 @@ a {
   justify-content: center;
   font-family: 'Wix Madefor Display', Arial, sans-serif;
   font-weight: 700;
-  font-size: 14px;
+  font-size: 16px;
   border: none;
   border-radius: 10px;
   cursor: pointer;
@@ -786,7 +794,7 @@ a {
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  font-size: 15px;
+  font-size: 17px;
   color: #3a3a3a;
   line-height: 1.5;
 }
@@ -831,15 +839,15 @@ a {
   margin-bottom: 20px;
 }
 .direction-title {
-  font-size: 19px;
+  font-size: 21px;
   font-weight: 800;
   color: #0a0a0a;
   line-height: 1.25;
   margin-bottom: 12px;
 }
 .direction-desc {
-  font-size: 14px;
-  color: #646464;
+  font-size: 16px;
+  color: #555555;
   line-height: 1.65;
 }
 .directions-btn-wrap {
@@ -881,7 +889,7 @@ a {
   flex-grow: 1;
 }
 .project-cat {
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -889,24 +897,24 @@ a {
   margin-bottom: 8px;
 }
 .project-title {
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 800;
   color: #0a0a0a;
   line-height: 1.3;
   margin-bottom: 10px;
 }
 .project-desc {
-  font-size: 14px;
-  color: #646464;
+  font-size: 16px;
+  color: #555555;
   line-height: 1.6;
   flex-grow: 1;
   margin-bottom: 20px;
 }
 .project-badge {
   align-self: flex-start;
-  padding: 5px 14px 7px;
+  padding: 6px 16px 8px;
   border-radius: 8px;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 700;
   background: #21523E;
   color: #fff;
@@ -1182,32 +1190,32 @@ a {
   filter: brightness(0) invert(1);
 }
 .footer-brand-title {
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 800;
   color: #fff;
   text-transform: uppercase;
   letter-spacing: 0.03em;
 }
 .footer-brand-sub {
-  font-size: 11px;
+  font-size: 12px;
   color: #F7BD3E;
   font-weight: 600;
 }
 .footer-org-desc {
-  font-size: 14px;
-  color: #646464;
+  font-size: 15px;
+  color: #888888;
   line-height: 1.65;
   margin-bottom: 20px;
 }
 .footer-edrpou-tag {
-  font-size: 13px;
-  color: #646464;
+  font-size: 14px;
+  color: #888888;
 }
 .footer-edrpou-tag strong {
   color: #F7BD3E;
 }
 .footer-col-title {
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -1221,8 +1229,8 @@ a {
   gap: 12px;
 }
 .footer-nav-list a {
-  font-size: 14px;
-  color: #646464;
+  font-size: 16px;
+  color: #888888;
   font-weight: 500;
   transition: color 0.2s;
 }
@@ -1233,15 +1241,15 @@ a {
   margin-bottom: 18px;
 }
 .footer-contact-label {
-  font-size: 12px;
-  color: #646464;
+  font-size: 13px;
+  color: #888888;
   text-transform: uppercase;
   font-weight: 700;
   letter-spacing: 0.05em;
   margin-bottom: 4px;
 }
 .footer-contact-val {
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 700;
   color: #fff;
 }
@@ -1256,8 +1264,8 @@ a {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-size: 13px;
-  color: #646464;
+  font-size: 14px;
+  color: #888888;
 }
 .footer-rights { }
 .footer-socials {
@@ -1266,8 +1274,8 @@ a {
   align-items: center;
 }
 .footer-socials a {
-  color: #646464;
-  font-size: 13px;
+  color: #888888;
+  font-size: 14px;
   transition: color 0.2s;
 }
 .footer-socials a:hover {

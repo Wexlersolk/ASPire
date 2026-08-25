@@ -30,7 +30,7 @@ export function renderHero(dict, onOpenModal, onNavigate) {
         </div>
 
         <div class="hero-img-card-wrap">
-          <img src="${teamImg}" alt="ГО «Платформа агро рішень» на полях України" class="hero-photo-img" />
+          <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&q=80&w=1200" alt="Комбайни та агротехніка на полях України" class="hero-photo-img" style="border-radius: 20px; object-fit: cover; height: 100%;" />
           <div class="hero-photo-badge">
             <div class="hero-badge-val">19 000+</div>
             <div class="hero-badge-txt">Агропідприємств у<br>24 областях України</div>

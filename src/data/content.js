@@ -16,16 +16,8 @@ export const contentData = {
       badge: 'Місія ГО «Платформа агро рішень»',
       title: 'Наш Стратегічний Вектор та Місія',
       primaryText: '«Сприяння сталому розвитку аграрного сектору України шляхом інтеграції до європейських ринків, модернізації державних систем та впровадження інноваційних технологій, що забезпечують економічне зростання, соціальну інклюзію та продовольчу безпеку в умовах викликів часу».',
-      variants: [
-        {
-          title: 'Фокус на експертизу та партнерство',
-          text: '«Забезпечення ефективної експертної підтримки агровиробників та державних інституцій України у процесі євроінтеграції, впровадження ринкових реформ та розвитку сільських територій на основі передових міжнародних стандартів та успішного досвіду масштабних проєктів».'
-        },
-        {
-          title: 'Лаконічний вектор',
-          text: '«Всебічна підтримка модернізації українського агросектору, сприяння його успішній інтеграції до ЄС та забезпечення інклюзивного економічного розвитку сільських територій на засадах прозорості, інноваційності та високих міжнародних стандартів».'
-        }
-      ]
+      strategicMethodTitle: 'Стратегічний метод',
+      strategicMethodText: 'Забезпечення ефективної експертної підтримки агровиробників та державних інституцій України у процесі євроінтеграції, впровадження ринкових реформ та розвитку сільських територій на основі передових міжнародних стандартів.'
     },
 
     hero: {
@@ -40,7 +32,7 @@ export const contentData = {
     stats: [
       { value: '19 000+', label: 'Агропідприємств у співпраці' },
       { value: '24', label: 'Областей України охоплено' },
-      { value: 'Мінагро', label: 'Ключовий державний партнер' },
+      { value: 'Міністерство аграрної політики та продовольства України', label: 'Ключовий державний партнер' },
       { value: 'EU Standards', label: 'GlobalGAP, GAEP, GMP' }
     ],
 
@@ -117,7 +109,7 @@ export const contentData = {
           id: 'p-active-1',
           title: '«Сприяння публічно-приватному діалогу між ОМС та агробізнесом»',
           category: 'Діючий проєкт (серпень 2025 – лютий 2026)',
-          image: '/src/assets/community_farmers.jpg',
+          image: 'https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&q=80&w=800',
           desc: 'Запровадження стійких механізмів публічно-приватного діалогу між органами місцевого самоврядування та аграрним бізнесом у Львівській, Харківській та Одеській областях за підтримки Фонду «Східна Європа».',
           status: 'Діючий'
         },
@@ -125,7 +117,7 @@ export const contentData = {
           id: 'p-dev-1',
           title: '«Інноваційні технології моніторингу ґрунтів (MRV)»',
           category: 'В розробці',
-          image: '/src/assets/soil_testing_lab.jpg',
+          image: 'https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&q=80&w=800',
           desc: 'Розробка технологій вимірювання, звітності та верифікації (MRV) для оцінки здоров\'я ґрунтів (вологоутримання, органічні речовини) та впровадження регенеративного землеробства.',
           status: 'В розробці'
         },
@@ -133,7 +125,7 @@ export const contentData = {
           id: 'p-1',
           title: '«Посівна 2026: Порятунок врожаю»',
           category: 'Гуманітарна допомога',
-          image: '/src/assets/community_farmers.jpg',
+          image: 'https://images.unsplash.com/photo-1574943320219-553eb213f72d?auto=format&fit=crop&q=80&w=800',
           desc: 'Доставка 500 тонн якісного насіння пшениці та овочевих культур малим фермерам у постраждалих регіонах.',
           status: 'У процесі'
         },
@@ -141,7 +133,7 @@ export const contentData = {
           id: 'p-2',
           title: '«Сонячне зрошення для громад»',
           category: 'Енергонезалежність',
-          image: '/src/assets/irrigation_solar.jpg',
+          image: 'https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&q=80&w=800',
           desc: 'Монтаж 40 автономних сонячних станцій для автоматизованого крапельного поливу полів південних областей.',
           status: 'Завершено II етап'
         }
@@ -151,20 +143,11 @@ export const contentData = {
     contacts: {
       badge: 'Зв\'язатися з нами',
       title: 'Контакти',
-      desc: 'Готові до співпраці? Наш досвід — це ваша впевненість у реалізації проєктів будь-якої складності. Напишіть нам або завітайте до офісу.',
+      desc: 'Готові до співпраці? Наш досвід — це ваша впевненість у реалізації проєктів будь-якої складності. Напишіть або зателефонуйте нам.',
       phoneLabel: 'Телефон гарячої лінії',
       phoneVal: '+380 67 505 5627, +380 50 5726990',
       emailLabel: 'Електронна пошта',
-      emailVal: 'agrosplatform@gmail.com',
-      addressLabel: 'Адреса офісу',
-      addressVal: 'м. Київ, вул. Аграрна 14',
-      formNameLabel: 'Ваше ім’я або назва господарства / організації',
-      formNamePlaceholder: 'Іван Петренко',
-      formPhoneLabel: 'Номер телефону',
-      formPhonePlaceholder: '+380 50 123 45 67',
-      formMsgLabel: 'Повідомлення / Суть звернення',
-      formMsgPlaceholder: 'Опишіть ваше запитання або пропозицію співпраці...',
-      btnSubmit: 'Надіслати повідомлення'
+      emailVal: 'agrosplatform@gmail.com'
     },
 
     modal: {
@@ -193,16 +176,8 @@ export const contentData = {
       badge: 'Mission of NGO "Agro Solutions Platform"',
       title: 'Our Strategic Vector & Mission',
       primaryText: '"Promoting the sustainable development of Ukraine\'s agricultural sector through integration into European markets, modernization of state systems, and implementation of innovative technologies that ensure economic growth, social inclusion, and food security under current challenges."',
-      variants: [
-        {
-          title: 'Expertise & Partnership Focus',
-          text: '"Providing effective expert support to agricultural producers and Ukrainian state institutions in the process of EU integration, implementation of market reforms, and rural development based on advanced international standards."'
-        },
-        {
-          title: 'Concise Vector',
-          text: '"Comprehensive support for modernizing Ukraine\'s agricultural sector, promoting its successful integration into the EU, and ensuring inclusive economic development of rural areas on principles of transparency and innovation."'
-        }
-      ]
+      strategicMethodTitle: 'Strategic Method',
+      strategicMethodText: 'Providing effective expert support to agricultural producers and Ukrainian state institutions in the process of EU integration, implementation of market reforms, and rural development based on advanced international standards.'
     },
 
     hero: {
@@ -217,7 +192,7 @@ export const contentData = {
     stats: [
       { value: '19,000+', label: 'Partner Agro-Enterprises' },
       { value: '24', label: 'Regions of Ukraine Covered' },
-      { value: 'MinAgri', label: 'Key State Institution Partner' },
+      { value: 'Ministry of Agrarian Policy and Food of Ukraine', label: 'Key State Institution Partner' },
       { value: 'EU Standards', label: 'GlobalGAP, GAEP, GMP' }
     ],
 
@@ -294,7 +269,7 @@ export const contentData = {
           id: 'p-active-1',
           title: '«Promoting Public-Private Dialogue between Municipalities & Agribusiness»',
           category: 'Active Project (Aug 2025 – Feb 2026)',
-          image: '/src/assets/community_farmers.jpg',
+          image: 'https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&q=80&w=800',
           desc: 'Establishing sustainable public-private dialogue mechanisms between rural local governments and agribusiness in Lviv, Kharkiv, and Odesa regions, supported by the East Europe Foundation.',
           status: 'Active'
         },
@@ -302,7 +277,7 @@ export const contentData = {
           id: 'p-dev-1',
           title: '«Innovative MRV Technologies for Soil Health»',
           category: 'In Development',
-          image: '/src/assets/soil_testing_lab.jpg',
+          image: 'https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&q=80&w=800',
           desc: 'Developing Measurement, Reporting, and Verification (MRV) tech for monitoring soil organic matter, moisture retention, and regenerative farming practices.',
           status: 'In Development'
         },
@@ -310,7 +285,7 @@ export const contentData = {
           id: 'p-1',
           title: '«Spring Sowing 2026: Crop Rescue»',
           category: 'Humanitarian Relief',
-          image: '/src/assets/community_farmers.jpg',
+          image: 'https://images.unsplash.com/photo-1574943320219-553eb213f72d?auto=format&fit=crop&q=80&w=800',
           desc: 'Delivering 500 tons of high-grade wheat and vegetable seeds to smallholders in affected regions.',
           status: 'In Progress'
         },
@@ -318,7 +293,7 @@ export const contentData = {
           id: 'p-2',
           title: '«Solar Irrigation Microgrids»',
           category: 'Clean Energy',
-          image: '/src/assets/irrigation_solar.jpg',
+          image: 'https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&q=80&w=800',
           desc: 'Installing 40 off-grid solar pumping hubs for automated drip irrigation across southern fields.',
           status: 'Phase II Complete'
         }
@@ -328,20 +303,11 @@ export const contentData = {
     contacts: {
       badge: 'Get In Touch',
       title: 'Contacts',
-      desc: 'Ready for cooperation? Our experience is your confidence in project success. Write to us or visit our headquarters.',
+      desc: 'Ready for cooperation? Our experience is your confidence in project success. Write or call us directly.',
       phoneLabel: 'Hotline Telephone',
       phoneVal: '+380 67 505 5627, +380 50 5726990',
       emailLabel: 'Direct Email',
-      emailVal: 'agrosplatform@gmail.com',
-      addressLabel: 'Headquarters Address',
-      addressVal: 'Kyiv, Agrarna St. 14',
-      formNameLabel: 'Your Name or Farm/Organization Name',
-      formNamePlaceholder: 'John Doe',
-      formPhoneLabel: 'Phone Number',
-      formPhonePlaceholder: '+380 50 123 45 67',
-      formMsgLabel: 'Message / Inquiry Details',
-      formMsgPlaceholder: 'Describe your request or partnership proposal...',
-      btnSubmit: 'Send Message'
+      emailVal: 'agrosplatform@gmail.com'
     },
 
     modal: {

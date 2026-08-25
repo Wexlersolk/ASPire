@@ -6,9 +6,8 @@ export const organizationData = {
   name: 'Благодійний фонд «ASPire»',
   nameEn: 'ASPire Foundation',
   tagline: 'Підтримка фермерів та відновлення аграрного потенціалу',
-  phone: '+380 (44) 555-01-99',
-  email: 'info@aspire-foundation.org',
-  address: 'м. Київ, вул. Аграрна 14',
+  phone: '+380 67 505 5627, +380 50 5726990',
+  email: 'agrosplatform@gmail.com',
   
   navLinks: [
     { id: 'about', label: 'Про нас', href: '#about' },

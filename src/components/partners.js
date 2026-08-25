@@ -15,7 +15,7 @@ export function renderPartners(lang) {
   };
 
   const partners = [
-    { icon: '🏛️', name: 'Мінагрополітики України', role: 'Стратегічний державний партнер' },
+    { icon: '🏛️', name: 'Міністерство аграрної політики та продовольства України', role: 'Стратегічний державний партнер' },
     { icon: '🌍', name: 'Фонд «Східна Європа»', role: 'Грантовий партнер' },
     { icon: '🌿', name: 'GlobalGAP Ukraine', role: 'Партнер із сертифікації' },
     { icon: '🇪🇺', name: 'EU Acquis Agri Hub', role: 'Євроінтеграційний партнер' },
