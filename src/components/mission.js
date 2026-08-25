@@ -17,14 +17,7 @@ export function renderMission(missionData) {
           </div>
           <div class="mission-text-wrap">
             <span class="section-label">${m.badge}</span>
-            <h2 class="section-title-lg">${m.title}</h2>
-            <blockquote class="mission-quote" style="margin-top: 20px; font-size: 20px; line-height: 1.6; color: #21523E; font-weight: 600; border-left: 4px solid #F7BD3E; padding-left: 18px; margin-bottom: 24px;">${m.primaryText}</blockquote>
-            ${m.strategicMethodText ? `
-              <div class="strategic-method-block" style="background: #f6f6f6; padding: 24px; border-radius: 16px; border: 1px solid #ebebeb;">
-                <h3 style="font-size: 19px; font-weight: 800; color: #0a0a0a; margin-bottom: 8px;">🎯 ${m.strategicMethodTitle || 'Стратегічний метод'}</h3>
-                <p style="font-size: 17px; color: #3a3a3a; line-height: 1.6; margin: 0;">${m.strategicMethodText}</p>
-              </div>
-            ` : ''}
+            <blockquote class="mission-quote" style="margin-top: 16px; font-size: 22px; line-height: 1.6; color: #21523E; font-weight: 600; border-left: 4px solid #F7BD3E; padding-left: 20px;">${m.primaryText}</blockquote>
           </div>
         </div>
       </div>

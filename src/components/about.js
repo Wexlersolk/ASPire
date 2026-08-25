@@ -22,10 +22,10 @@ export function renderAbout(about, isPage = false, onNavigate) {
         <div class="container">
           <div class="about-grid" style="margin-bottom: 80px;">
             <div>
-              <span class="section-label">Хто ми</span>
-              <h2 class="section-title-lg">Стратегічний партнер агросектору</h2>
+              <span class="section-label">${about.whoWeAreLabel || 'Хто ми'}</span>
+              <h2 class="section-title-lg">${about.whoWeAreTitle || 'Стратегічний партнер агросектору'}</h2>
               <p class="section-desc" style="margin-bottom: 8px;">
-                Наш фундамент — багаторічний досвід реалізації масштабних агропроєктів. Ми не починаємо з нуля: ми — команда експертів із налагодженою інфраструктурою та прямою співпрацею з державними інституціями.
+                ${about.whoWeAreDesc || ''}
               </p>
               <ul class="about-points">
                 ${about.points.map(pt => `
@@ -43,7 +43,7 @@ export function renderAbout(about, isPage = false, onNavigate) {
 
           ${about.advantages ? `
             <div style="margin-bottom: 80px;">
-              <span class="section-label">Наші переваги</span>
+              <span class="section-label">${about.advantagesLabel || 'Наші переваги'}</span>
               <h2 class="section-title-lg" style="margin-bottom: 32px;">${about.advantagesTitle || 'Чому обирають нас?'}</h2>
               <div class="advantages-grid">
                 ${about.advantages.map(adv => `
@@ -58,7 +58,7 @@ export function renderAbout(about, isPage = false, onNavigate) {
 
           ${about.competencies ? `
             <div>
-              <span class="section-label">Компетенції</span>
+              <span class="section-label">${about.competenciesLabel || 'Компетенції'}</span>
               <h2 class="section-title-lg" style="margin-bottom: 32px;">${about.competenciesTitle || 'Ключові компетенції'}</h2>
               <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;">
                 ${about.competencies.map((comp, idx) => `
@@ -91,7 +91,7 @@ export function renderAbout(about, isPage = false, onNavigate) {
                 `).join('')}
               </ul>
               <div class="about-btn-wrap">
-                <a href="/about" class="btn btn-primary" data-path="/about">Дізнатися більше</a>
+                <a href="/about" class="btn btn-primary" data-path="/about">${about.btnLearnMore || 'Дізнатися більше'}</a>
               </div>
             </div>
             <div class="about-img-wrap">

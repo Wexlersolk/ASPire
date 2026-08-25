@@ -151,7 +151,7 @@ function renderApp() {
     renderHero(dict, openDonateModal, navigateTo);
     renderMission(dict.mission);
     renderStats(dict.stats);
-    renderNews(currentLang, navigateTo);
+    newsRoot.innerHTML = '';
     renderAbout(dict.about, false, navigateTo);
     renderDirections(dict.directions, false, navigateTo);
     renderProjects(dict.projects, false, navigateTo);
@@ -161,7 +161,7 @@ function renderApp() {
   }
 
   // Render Authentic Footer
-  renderFooter(dict.nav, dict.footer.rights, navigateTo);
+  renderFooter(dict.nav, dict.footer, navigateTo);
 
   // Initialize Modal
   initDonateModal(dict.modal);

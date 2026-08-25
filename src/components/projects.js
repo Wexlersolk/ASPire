@@ -48,7 +48,7 @@ export function renderProjects(projects, isPage = false, onNavigate) {
               <h2 class="section-title-lg">${projects.title}</h2>
               <p class="section-desc" style="max-width: 600px;">${projects.desc}</p>
             </div>
-            <a href="/projects" class="btn btn-secondary" data-path="/projects" style="flex-shrink: 0;">Всі проєкти</a>
+            <a href="/projects" class="btn btn-secondary" data-path="/projects" style="flex-shrink: 0;">${projects.btnAll || 'Всі проєкти'}</a>
           </div>
           <div class="projects-grid">
             ${previewItems.map(cardHTML).join('')}

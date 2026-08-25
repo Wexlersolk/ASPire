@@ -22,9 +22,9 @@ export function renderContacts(contacts, isPage = false) {
         <div class="container" style="max-width: 800px; margin: 0 auto;">
           <div class="contact-info-block" style="text-align: center;">
             <div style="margin-bottom: 40px;">
-              <h2 class="section-title-lg">Наші реквізити та контакти</h2>
+              <h2 class="section-title-lg">${c.pageTitle || 'Наші реквізити та контакти'}</h2>
               <p class="section-desc" style="margin: 0 auto;">
-                Зв'яжіться з нашими експертами для консультацій щодо євроінтеграції, впровадження реформ або міжнародного партнерства.
+                ${c.pageDesc || ''}
               </p>
             </div>
 

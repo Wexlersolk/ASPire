@@ -55,7 +55,7 @@ export function renderDirections(directions, isPage = false, onNavigate) {
           </div>
 
           <div class="directions-btn-wrap">
-            <a href="/directions" class="btn btn-secondary" data-path="/directions">Переглянути всі напрями</a>
+            <a href="/directions" class="btn btn-secondary" data-path="/directions">${directions.btnAll || 'Переглянути всі напрями'}</a>
           </div>
         </div>
       </section>

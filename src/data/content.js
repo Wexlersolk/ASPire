@@ -26,13 +26,14 @@ export const contentData = {
       subtitle: 'Всебічна підтримка агровиробників, модернізації державних систем та сприяння успішній євроінтеграції України.',
       btnSupport: 'Потрібна допомога',
       btnDonate: 'Підтримати фонд',
-      btnLearnMore: 'Про місію та нас'
+      btnLearnMore: 'Про місію та нас',
+      badgeTxt: 'Агропідприємств у<br>24 областях України'
     },
 
     stats: [
       { value: '19 000+', label: 'Агропідприємств у співпраці' },
       { value: '24', label: 'Областей України охоплено' },
-      { value: 'Міністерство аграрної політики та продовольства України', label: 'Ключовий державний партнер' },
+      { value: 'Мінагрополітики України', label: 'Ключовий державний партнер' },
       { value: 'EU Standards', label: 'GlobalGAP, GAEP, GMP' }
     ],
 
@@ -40,6 +41,10 @@ export const contentData = {
       badge: 'Про організацію',
       title: 'Хто ми та наші ключові переваги',
       desc: 'ГО «Платформа агро рішень» — це українська неприбуткова організація, заснована у 2025 році з метою стати надійним стратегічним партнером у розвитку українського агросектору, забезпеченні його сталого зростання та успішної євроінтеграції. Наш фундамент — багаторічний досвід реалізації різноманітних агропроєктів, налагоджена інфраструктура та довіра в громадах.',
+      whoWeAreLabel: 'Хто ми',
+      whoWeAreTitle: 'Стратегічний партнер агросектору',
+      whoWeAreDesc: 'Наш фундамент — багаторічний досвід реалізації масштабних агропроєктів. Ми не починаємо з нуля: ми — команда експертів із налагодженою інфраструктурою та прямою співпрацею з державними інституціями.',
+      advantagesLabel: 'Наші переваги',
       advantagesTitle: 'Чому обирають нас?',
       advantages: [
         {
@@ -48,7 +53,7 @@ export const contentData = {
         },
         {
           title: 'Державна інтеграція',
-          desc: 'Співпрацюємо з Міністерством аграрної політики та продовольства України у впровадженні реформ та цифрових систем.'
+          desc: 'Співпрацюємо з Мінагрополітики України у впровадженні реформ та цифрових систем.'
         },
         {
           title: 'Експертиза євроінтеграції',
@@ -59,6 +64,7 @@ export const contentData = {
           desc: 'Підтримуємо інклюзію, розвиток жіночого фермерства та програми реінтеграції ветеранів.'
         }
       ],
+      competenciesLabel: 'Компетенції',
       competenciesTitle: 'Наші ключові компетенції',
       competencies: [
         'Розвиток агроланцюгів доданої вартості (від вирощування зернових, олійних, ягід до переробки)',
@@ -71,13 +77,15 @@ export const contentData = {
         'Досвід антикризового менеджменту в умовах воєнного часу',
         'Глибоке розуміння вимог та acquis Європейського Союзу',
         'Перевірені механізми для реалізації міжнародних проєктів'
-      ]
+      ],
+      btnLearnMore: 'Дізнатися більше'
     },
 
     directions: {
       badge: 'Ключові напрямки',
       title: 'Напрямки діяльності',
       desc: 'Фокусуємося на трьох ключових напрямках, які охоплюють увесь спектр потреб агросектору — від підтримки окремих виробників до державних реформ.',
+      btnAll: 'Переглянути всі напрями',
       items: [
         {
           id: 'dir-1',
@@ -104,6 +112,7 @@ export const contentData = {
       badge: 'Програми та Ініціативи',
       title: 'Проєкти організації',
       desc: 'Практична допомога та стратегічні проєкти впроваджувані ГО «Платформа агро рішень».',
+      btnAll: 'Всі проєкти',
       items: [
         {
           id: 'p-active-1',
@@ -120,22 +129,6 @@ export const contentData = {
           image: 'https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&q=80&w=800',
           desc: 'Розробка технологій вимірювання, звітності та верифікації (MRV) для оцінки здоров\'я ґрунтів (вологоутримання, органічні речовини) та впровадження регенеративного землеробства.',
           status: 'В розробці'
-        },
-        {
-          id: 'p-1',
-          title: '«Посівна 2026: Порятунок врожаю»',
-          category: 'Гуманітарна допомога',
-          image: 'https://images.unsplash.com/photo-1574943320219-553eb213f72d?auto=format&fit=crop&q=80&w=800',
-          desc: 'Доставка 500 тонн якісного насіння пшениці та овочевих культур малим фермерам у постраждалих регіонах.',
-          status: 'У процесі'
-        },
-        {
-          id: 'p-2',
-          title: '«Сонячне зрошення для громад»',
-          category: 'Енергонезалежність',
-          image: 'https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&q=80&w=800',
-          desc: 'Монтаж 40 автономних сонячних станцій для автоматизованого крапельного поливу полів південних областей.',
-          status: 'Завершено II етап'
         }
       ]
     },
@@ -144,6 +137,8 @@ export const contentData = {
       badge: 'Зв\'язатися з нами',
       title: 'Контакти',
       desc: 'Готові до співпраці? Наш досвід — це ваша впевненість у реалізації проєктів будь-якої складності. Напишіть або зателефонуйте нам.',
+      pageTitle: 'Наші реквізити та контакти',
+      pageDesc: 'Зв\'яжіться з нашими експертами для консультацій щодо євроінтеграції, впровадження реформ або міжнародного партнерства.',
       phoneLabel: 'Телефон гарячої лінії',
       phoneVal: '+380 67 505 5627, +380 50 5726990',
       emailLabel: 'Електронна пошта',
@@ -160,6 +155,10 @@ export const contentData = {
     },
 
     footer: {
+      orgDesc: 'Неприбуткова громадська організація, заснована у 2025 році для системної підтримки агровиробників, модернізації державних систем та забезпечення євроінтеграції України.',
+      navTitle: 'Навігація',
+      contactsTitle: 'Контакти',
+      phoneLabel: 'Телефон:',
       rights: '© 2026 ГО «Платформа агро рішень» (ASPire). Всі права захищено.'
     }
   },
@@ -186,13 +185,14 @@ export const contentData = {
       subtitle: 'Comprehensive support for agricultural producers, modernization of state systems, and facilitating Ukraine\'s successful EU integration.',
       btnSupport: 'Need Assistance',
       btnDonate: 'Support Organization',
-      btnLearnMore: 'Our Mission & About Us'
+      btnLearnMore: 'Our Mission & About Us',
+      badgeTxt: 'Partner Agro-Enterprises<br>across 24 regions of Ukraine'
     },
 
     stats: [
       { value: '19,000+', label: 'Partner Agro-Enterprises' },
       { value: '24', label: 'Regions of Ukraine Covered' },
-      { value: 'Ministry of Agrarian Policy and Food of Ukraine', label: 'Key State Institution Partner' },
+      { value: 'Ministry of Agrarian Policy of Ukraine', label: 'Key State Institution Partner' },
       { value: 'EU Standards', label: 'GlobalGAP, GAEP, GMP' }
     ],
 
@@ -200,6 +200,10 @@ export const contentData = {
       badge: 'About Organization',
       title: 'Who We Are & Key Advantages',
       desc: 'NGO "Agro Solutions Platform" is a Ukrainian non-profit organization established in 2025 as a reliable strategic partner for agricultural sector development, sustainable growth, and European integration. Our foundation rests on years of experience in agricultural project delivery, established infrastructure, and community trust.',
+      whoWeAreLabel: 'Who We Are',
+      whoWeAreTitle: 'Strategic Partner of the Agricultural Sector',
+      whoWeAreDesc: 'Our foundation is built on years of delivering large-scale agricultural projects. We operate as a dedicated expert team with robust infrastructure and direct partnership with state institutions.',
+      advantagesLabel: 'Our Advantages',
       advantagesTitle: 'Why Choose Us?',
       advantages: [
         {
@@ -208,7 +212,7 @@ export const contentData = {
         },
         {
           title: 'State Integration',
-          desc: 'Key partner of the Ministry of Agrarian Policy and Food of Ukraine, managing digital registries and implementing reforms.'
+          desc: 'Key partner of the Ministry of Agrarian Policy of Ukraine, managing digital registries and implementing reforms.'
         },
         {
           title: 'EU Integration Expertise',
@@ -219,6 +223,7 @@ export const contentData = {
           desc: 'Active support for social inclusion, women in agriculture, and veteran reintegration programs.'
         }
       ],
+      competenciesLabel: 'Competencies',
       competenciesTitle: 'Our Core Competencies',
       competencies: [
         'Value Chain Development (from crop cultivation and berries to processing and storage)',
@@ -231,13 +236,15 @@ export const contentData = {
         'Proven crisis management experience in wartime conditions',
         'Deep understanding of European Union acquis and standards',
         'Turnkey mechanisms for executing international aid projects'
-      ]
+      ],
+      btnLearnMore: 'Learn More'
     },
 
     directions: {
       badge: 'Key Operational Spheres',
       title: 'Activity Directions',
       desc: 'We focus on three primary pillars covering the entire spectrum of agrarian sector needs — from local farmers to national policy reforms.',
+      btnAll: 'View All Directions',
       items: [
         {
           id: 'dir-1',
@@ -264,6 +271,7 @@ export const contentData = {
       badge: 'Programs & Initiatives',
       title: 'Organization Projects',
       desc: 'Practical field operations and strategic initiatives implemented by NGO "Agro Solutions Platform".',
+      btnAll: 'All Projects',
       items: [
         {
           id: 'p-active-1',
@@ -280,22 +288,6 @@ export const contentData = {
           image: 'https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&q=80&w=800',
           desc: 'Developing Measurement, Reporting, and Verification (MRV) tech for monitoring soil organic matter, moisture retention, and regenerative farming practices.',
           status: 'In Development'
-        },
-        {
-          id: 'p-1',
-          title: '«Spring Sowing 2026: Crop Rescue»',
-          category: 'Humanitarian Relief',
-          image: 'https://images.unsplash.com/photo-1574943320219-553eb213f72d?auto=format&fit=crop&q=80&w=800',
-          desc: 'Delivering 500 tons of high-grade wheat and vegetable seeds to smallholders in affected regions.',
-          status: 'In Progress'
-        },
-        {
-          id: 'p-2',
-          title: '«Solar Irrigation Microgrids»',
-          category: 'Clean Energy',
-          image: 'https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&q=80&w=800',
-          desc: 'Installing 40 off-grid solar pumping hubs for automated drip irrigation across southern fields.',
-          status: 'Phase II Complete'
         }
       ]
     },
@@ -304,6 +296,8 @@ export const contentData = {
       badge: 'Get In Touch',
       title: 'Contacts',
       desc: 'Ready for cooperation? Our experience is your confidence in project success. Write or call us directly.',
+      pageTitle: 'Our Details & Contacts',
+      pageDesc: 'Contact our expert team for consultations on European integration, policy reforms, or international cooperation.',
       phoneLabel: 'Hotline Telephone',
       phoneVal: '+380 67 505 5627, +380 50 5726990',
       emailLabel: 'Direct Email',
@@ -320,6 +314,10 @@ export const contentData = {
     },
 
     footer: {
+      orgDesc: 'Non-profit non-governmental organization established in 2025 for systemic support of agricultural producers, state systems modernization, and facilitating Ukraine\'s EU integration.',
+      navTitle: 'Navigation',
+      contactsTitle: 'Contacts',
+      phoneLabel: 'Phone:',
       rights: '© 2026 NGO "Agro Solutions Platform" (ASPire). All rights reserved.'
     }
   }

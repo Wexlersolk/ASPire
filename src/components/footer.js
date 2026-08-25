@@ -4,9 +4,11 @@
 
 import logoImg from '../assets/logo_1.jpg';
 
-export function renderFooter(navLinks, rights, onNavigate) {
+export function renderFooter(navLinks, footerDict, onNavigate) {
   const container = document.getElementById('footer-root');
   if (!container) return;
+
+  const f = footerDict || {};
 
   container.innerHTML = `
     <footer class="site-footer-ngo">
@@ -21,15 +23,12 @@ export function renderFooter(navLinks, rights, onNavigate) {
               </div>
             </a>
             <p class="footer-org-desc">
-              Неприбуткова громадська організація, заснована у 2025 році для системної підтримки агровиробників, модернізації державних систем та забезпечення євроінтеграції України.
+              ${f.orgDesc || 'Неприбуткова громадська організація, заснована у 2025 році для системної підтримки агровиробників, модернізації державних систем та забезпечення євроінтеграції України.'}
             </p>
-            <div class="footer-edrpou-tag">
-              <strong>Код ЄДРПОУ:</strong> 45892104
-            </div>
           </div>
 
           <div class="footer-col-nav">
-            <h4 class="footer-col-title">Навігація</h4>
+            <h4 class="footer-col-title">${f.navTitle || 'Навігація'}</h4>
             <ul class="footer-nav-list">
               ${navLinks.map(l => `
                 <li>
@@ -42,9 +41,9 @@ export function renderFooter(navLinks, rights, onNavigate) {
           </div>
 
           <div class="footer-col-contacts">
-            <h4 class="footer-col-title">Контакти</h4>
+            <h4 class="footer-col-title">${f.contactsTitle || 'Контакти'}</h4>
             <div class="footer-contact-item">
-              <span class="footer-contact-label">Телефон:</span>
+              <span class="footer-contact-label">${f.phoneLabel || 'Телефон:'}</span>
               <a href="tel:+380675055627" class="footer-contact-val">+380 67 505 5627, +380 50 5726990</a>
             </div>
             <div class="footer-contact-item">
@@ -55,7 +54,7 @@ export function renderFooter(navLinks, rights, onNavigate) {
         </div>
 
         <div class="footer-bottom-bar">
-          <div class="footer-rights">${rights}</div>
+          <div class="footer-rights">${f.rights || ''}</div>
           <div class="footer-socials">
             <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
             <span>•</span>

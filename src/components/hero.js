@@ -15,11 +15,6 @@ export function renderHero(dict, onOpenModal, onNavigate) {
     <section class="hero-section-ngo" id="top-hero">
       <div class="container hero-grid-ngo">
         <div class="hero-left-content">
-          <div class="hero-badge-strip">
-            <span class="pulse-dot-active"></span>
-            ${h.badge}
-          </div>
-
           <h1 class="hero-title-ngo">${h.title}</h1>
           <p class="hero-subtitle-ngo">${h.subtitle}</p>
 
@@ -33,7 +28,7 @@ export function renderHero(dict, onOpenModal, onNavigate) {
           <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&q=80&w=1200" alt="Комбайни та агротехніка на полях України" class="hero-photo-img" style="border-radius: 20px; object-fit: cover; height: 100%;" />
           <div class="hero-photo-badge">
             <div class="hero-badge-val">19 000+</div>
-            <div class="hero-badge-txt">Агропідприємств у<br>24 областях України</div>
+            <div class="hero-badge-txt">${h.badgeTxt || 'Агропідприємств у<br>24 областях України'}</div>
           </div>
         </div>
       </div>
