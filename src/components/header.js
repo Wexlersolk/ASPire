@@ -3,7 +3,7 @@
  * Clean: logo + org name, 4 nav links, no donate button
  */
 
-import logoImg from '../assets/logo_1.jpg';
+import logoImg from '../assets/logo1.jpeg';
 
 export function renderHeader(lang, currentPath, onNavigate) {
   const container = document.getElementById('header-root');

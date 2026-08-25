@@ -2,7 +2,7 @@
  * Authentic NGO Footer Component (East SOS Style)
  */
 
-import logoImg from '../assets/logo_1.jpg';
+import logoImg from '../assets/logo2.jpeg';
 
 export function renderFooter(navLinks, footerDict, onNavigate) {
   const container = document.getElementById('footer-root');

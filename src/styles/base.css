@@ -329,9 +329,11 @@ a {
   flex-shrink: 0;
 }
 .brand-logo-img {
-  height: 42px;
+  height: 74px;
+  max-height: 76px;
   width: auto;
   object-fit: contain;
+  mix-blend-mode: multiply;
 }
 .brand-text-block {
   display: flex;
@@ -339,7 +341,7 @@ a {
   line-height: 1.2;
 }
 .brand-name {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 800;
   color: #0a0a0a;
   letter-spacing: 0.02em;
@@ -359,11 +361,11 @@ a {
 .nav-list {
   display: flex;
   align-items: center;
-  gap: 36px;
+  gap: 32px;
   list-style: none;
 }
 .nav-link-item {
-  font-size: 17px;
+  font-size: 16px;
   font-weight: 700;
   color: #0a0a0a;
   text-decoration: none;
@@ -1185,19 +1187,23 @@ a {
   margin-bottom: 20px;
 }
 .footer-logo-img {
-  height: 44px;
+  height: 76px;
   width: auto;
-  filter: brightness(0) invert(1);
+  object-fit: contain;
+  background: #ffffff;
+  padding: 8px 14px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
 }
 .footer-brand-title {
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 800;
   color: #fff;
   text-transform: uppercase;
   letter-spacing: 0.03em;
 }
 .footer-brand-sub {
-  font-size: 12px;
+  font-size: 13px;
   color: #F7BD3E;
   font-weight: 600;
 }
