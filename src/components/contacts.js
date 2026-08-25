@@ -1,78 +1,79 @@
 /**
- * Contacts Component
+ * Contacts Component (Home preview & Dedicated Page view)
  */
 
-import { validateContactForm, showToast } from '../utils/dom.js';
-
-export function renderContacts(contacts) {
+export function renderContacts(contacts, isPage = false) {
   const container = document.getElementById('contacts-root');
   if (!container) return;
 
   const c = contacts;
 
-  container.innerHTML = `
-    <section class="section-padding" id="contacts" style="background: var(--color-bg-light);">
-      <div class="container">
-        <div class="contacts-box">
-          <div class="contacts-grid">
-            <div>
-              <span class="section-badge">${c.badge}</span>
-              <h2 class="section-title">${c.title}</h2>
-              <p style="color: var(--color-charcoal-gray); margin-bottom: 2rem;">${c.desc}</p>
+  if (isPage) {
+    container.innerHTML = `
+      <div class="page-banner">
+        <div class="container">
+          <span class="page-banner-badge">${c.badge}</span>
+          <h1 class="page-banner-title">${c.title}</h1>
+          <p class="page-banner-desc">${c.desc}</p>
+        </div>
+      </div>
 
-              <div class="contact-info-group">
-                <div class="contact-info-label">${c.phoneLabel}</div>
-                <div class="contact-info-val">${c.phoneVal}</div>
-              </div>
-              <div class="contact-info-group">
-                <div class="contact-info-label">${c.emailLabel}</div>
-                <div class="contact-info-val">${c.emailVal}</div>
-              </div>
-              <div class="contact-info-group">
-                <div class="contact-info-label">${c.addressLabel}</div>
-                <div class="contact-info-val">${c.addressVal}</div>
-              </div>
+      <section class="section-padding" id="contacts">
+        <div class="container" style="max-width: 800px; margin: 0 auto;">
+          <div class="contact-info-block" style="text-align: center;">
+            <div style="margin-bottom: 40px;">
+              <h2 class="section-title-lg">Наші реквізити та адреса</h2>
+              <p class="section-desc" style="margin: 0 auto;">
+                Зв'яжіться з нашими експертами для консультацій щодо євроінтеграції, впровадження реформ або міжнародного партнерства.
+              </p>
             </div>
 
-            <div>
-              <form id="contact-form">
-                <div class="form-group">
-                  <label for="contact-name" class="form-label">${c.formNameLabel}</label>
-                  <input type="text" id="contact-name" class="form-input" placeholder="${c.formNamePlaceholder}" required />
-                </div>
-                <div class="form-group">
-                  <label for="contact-phone" class="form-label">${c.formPhoneLabel}</label>
-                  <input type="tel" id="contact-phone" class="form-input" placeholder="${c.formPhonePlaceholder}" required />
-                </div>
-                <div class="form-group">
-                  <label for="contact-msg" class="form-label">${c.formMsgLabel}</label>
-                  <textarea id="contact-msg" class="form-textarea" rows="4" placeholder="${c.formMsgPlaceholder}" required></textarea>
-                </div>
-                <button type="submit" class="btn btn-forest" style="width: 100%;">${c.btnSubmit}</button>
-              </form>
+            <div class="contact-info-item" style="margin-bottom: 24px;">
+              <div class="contact-info-label">${c.phoneLabel}</div>
+              <div class="contact-info-val">
+                ${c.phoneVal.split(',').map(p => `<a href="tel:${p.replace(/[^0-9+]/g, '')}">${p.trim()}</a>`).join(', ')}
+              </div>
+            </div>
+            <div class="contact-info-item" style="margin-bottom: 24px;">
+              <div class="contact-info-label">${c.emailLabel}</div>
+              <div class="contact-info-val"><a href="mailto:${c.emailVal}">${c.emailVal}</a></div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-label">${c.addressLabel}</div>
+              <div class="contact-info-val">${c.addressVal}</div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
-  `;
+      </section>
+    `;
+  } else {
+    container.innerHTML = `
+      <section class="section-padding" id="contacts" style="background: #fff; border-top: 1px solid #ebebeb;">
+        <div class="container" style="max-width: 800px; margin: 0 auto;">
+          <div class="contact-info-block" style="text-align: center;">
+            <div style="margin-bottom: 40px;">
+              <span class="section-label">${c.badge}</span>
+              <h2 class="section-title-lg">${c.title}</h2>
+              <p class="section-desc" style="margin: 0 auto;">${c.desc}</p>
+            </div>
 
-  const form = container.querySelector('#contact-form');
-  if (form) {
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const name = container.querySelector('#contact-name').value;
-      const phone = container.querySelector('#contact-phone').value;
-      const message = container.querySelector('#contact-msg').value;
-
-      const val = validateContactForm({ name, phone, message });
-      if (!val.valid) {
-        showToast(val.error, 'error');
-        return;
-      }
-
-      showToast(`Thank you / Дякуємо, ${name}! Your inquiry was received.`, 'success');
-      form.reset();
-    });
+            <div class="contact-info-item" style="margin-bottom: 24px;">
+              <div class="contact-info-label">${c.phoneLabel}</div>
+              <div class="contact-info-val">
+                ${c.phoneVal.split(',').map(p => `<a href="tel:${p.replace(/[^0-9+]/g, '')}">${p.trim()}</a>`).join(', ')}
+              </div>
+            </div>
+            <div class="contact-info-item" style="margin-bottom: 24px;">
+              <div class="contact-info-label">${c.emailLabel}</div>
+              <div class="contact-info-val"><a href="mailto:${c.emailVal}">${c.emailVal}</a></div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-label">${c.addressLabel}</div>
+              <div class="contact-info-val">${c.addressVal}</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    `;
   }
 }

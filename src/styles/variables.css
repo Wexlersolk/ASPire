@@ -1,39 +1,26 @@
 /* ==========================================================================
-   ASPire Brand Design System - CSS Variables & Tokens
-   Official Palette from ui/colorscheme.md
+   ASPire CSS Variables
    ========================================================================== */
 
 :root {
-  /* Brand Primary Colors */
   --color-forest-green: #21523E;
   --color-golden-yellow: #F7BD3E;
   --color-golden-hover: #e5ab2b;
-
-  /* Typography & Structure Colors */
-  --color-navy-blue: #0A2045;
-  --color-charcoal-gray: #3F4748;
-
-  /* Background & Accent Colors */
+  --color-navy-blue: #0a0a0a;
+  --color-charcoal-gray: #646464;
   --color-bg-white: #FFFFFF;
-  --color-bg-light: #F4F6F7;
-  --color-mint-green: #D2F2E4;
+  --color-bg-light: #f6f6f6;
+  --color-mint-green: #edf5f0;
   --color-light-yellow: #FDF3D4;
   --color-sky-blue: #C5E0F4;
-  --color-border: #e2e8e5;
-
-  /* Fonts */
-  --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-
-  /* Wide Screen Layout Boundaries */
+  --color-border: #ebebeb;
+  --font-heading: 'Wix Madefor Display', Arial, sans-serif;
+  --font-body: 'Wix Madefor Display', Arial, sans-serif;
   --max-width-container: 1440px;
-
-  /* Radii & Shadows */
-  --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 20px;
-
-  --shadow-sm: 0 2px 10px rgba(10, 32, 69, 0.05);
-  --shadow-md: 0 8px 30px rgba(10, 32, 69, 0.08);
-  --shadow-lg: 0 16px 40px rgba(10, 32, 69, 0.12);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05), 0 4px 20px rgba(0,0,0,0.04);
+  --shadow-md: 0 8px 30px rgba(0,0,0,0.08);
+  --shadow-lg: 0 16px 60px rgba(0,0,0,0.12);
 }

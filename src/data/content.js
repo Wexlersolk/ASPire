@@ -1,81 +1,134 @@
 /**
  * ASPire Bilingual Content Store (UA & EN)
+ * Updated with official documentation from NGO "Agro Solutions Platform" (ГО «Платформа агро рішень»)
  */
 
 export const contentData = {
   ua: {
     nav: [
-      { id: 'about', label: 'Про нас', href: '#about' },
-      { id: 'directions', label: 'Напрями діяльності', href: '#directions' },
-      { id: 'projects', label: 'Проєкти', href: '#projects' },
-      { id: 'contacts', label: 'Контакти', href: '#contacts' }
+      { id: 'about', label: 'Про нас', href: '/about' },
+      { id: 'directions', label: 'Напрями діяльності', href: '/directions' },
+      { id: 'projects', label: 'Проєкти', href: '/projects' },
+      { id: 'contacts', label: 'Контакти', href: '/contacts' }
     ],
 
+    mission: {
+      badge: 'Місія ГО «Платформа агро рішень»',
+      title: 'Наш Стратегічний Вектор та Місія',
+      primaryText: '«Сприяння сталому розвитку аграрного сектору України шляхом інтеграції до європейських ринків, модернізації державних систем та впровадження інноваційних технологій, що забезпечують економічне зростання, соціальну інклюзію та продовольчу безпеку в умовах викликів часу».',
+      variants: [
+        {
+          title: 'Фокус на експертизу та партнерство',
+          text: '«Забезпечення ефективної експертної підтримки агровиробників та державних інституцій України у процесі євроінтеграції, впровадження ринкових реформ та розвитку сільських територій на основі передових міжнародних стандартів та успішного досвіду масштабних проєктів».'
+        },
+        {
+          title: 'Лаконічний вектор',
+          text: '«Всебічна підтримка модернізації українського агросектору, сприяння його успішній інтеграції до ЄС та забезпечення інклюзивного економічного розвитку сільських територій на засадах прозорості, інноваційності та високих міжнародних стандартів».'
+        }
+      ]
+    },
+
     hero: {
-      badge: 'Агро Платформа ASPire',
-      title: 'Підтримка аграріїв та розвиток сільських громад України',
-      subtitle: 'Благодійний фонд «ASPire» об’єднує фермерів, агрономів та міжнародних партнерів для гуманітарної допомоги насінням, відновлення зрошення та захисту продовольчої безпеки.',
+      badge: 'ASPire',
+      title: 'ГО «Платформа агро рішень»',
+      subtitle: 'Всебічна підтримка агровиробників, модернізації державних систем та сприяння успішній євроінтеграції України.',
       btnSupport: 'Потрібна допомога',
       btnDonate: 'Підтримати фонд',
-      btnLearnMore: 'Про нас'
+      btnLearnMore: 'Про місію та нас'
     },
 
     stats: [
-      { value: '45 000+', label: 'Фермерів отримали допомогу' },
-      { value: '120+', label: 'Відновлених систем зрошення' },
-      { value: '850+ т', label: 'Насіннєвого фонду передано' },
-      { value: '18 млн грн', label: 'Грантів для малого агробізнесу' }
+      { value: '19 000+', label: 'Агропідприємств у співпраці' },
+      { value: '24', label: 'Областей України охоплено' },
+      { value: 'Мінагро', label: 'Ключовий державний партнер' },
+      { value: 'EU Standards', label: 'GlobalGAP, GAEP, GMP' }
     ],
 
     about: {
       badge: 'Про організацію',
-      title: 'Хто ми та за що боремося',
-      desc: '«ASPire» (Agro Solutions Platform) — неприбуткова організація, заснована для системної допомоги фермерським господарствам України. Ми надаємо ресурси, консультації та обладнання для збереження стабільності аграрного сектору.',
+      title: 'Хто ми та наші ключові переваги',
+      desc: 'ГО «Платформа агро рішень» — це українська неприбуткова організація, заснована у 2025 році з метою стати надійним стратегічним партнером у розвитку українського агросектору, забезпеченні його сталого зростання та успішної євроінтеграції. Наш фундамент — багаторічний досвід реалізації різноманітних агропроєктів, налагоджена інфраструктура та довіра в громадах.',
+      advantagesTitle: 'Чому обирають нас?',
+      advantages: [
+        {
+          title: 'Масштаб та досвід',
+          desc: 'Охоплюємо всі області України та працюємо з понад 19 000 агропідприємств.'
+        },
+        {
+          title: 'Державна інтеграція',
+          desc: 'Співпрацюємо з Міністерством аграрної політики та продовольства України у впровадженні реформ та цифрових систем.'
+        },
+        {
+          title: 'Експертиза євроінтеграції',
+          desc: 'Забезпечуємо відповідність стандартам ЄС (GlobalGAP, GAEP, GMP) для українських експортерів.'
+        },
+        {
+          title: 'Соціальна відповідальність',
+          desc: 'Підтримуємо інклюзію, розвиток жіночого фермерства та програми реінтеграції ветеранів.'
+        }
+      ],
+      competenciesTitle: 'Наші ключові компетенції',
+      competencies: [
+        'Розвиток агроланцюгів доданої вартості (від вирощування зернових, олійних, ягід до переробки)',
+        'Політичні реформи та аналітика (супровід ринку землі, зрошення, аквакультури на основі даних)',
+        'Діджиталізація (управління складними реєстрами, системами відстеження продукції)',
+        'Комплексний супровід (відповідність вимогам щодо прозорості, антикорупційної політики та захисту даних)'
+      ],
       points: [
-        'Пряма адресна допомога малим господарствам',
-        'Прозоре використання кожного благодійного внеску',
-        'Впровадження енергоефективного та точного землеробства',
-        'Партнерство з міжнародними донорськими організаціями'
+        'Пряма співпраця з державними інституціями та громадами',
+        'Досвід антикризового менеджменту в умовах воєнного часу',
+        'Глибоке розуміння вимог та acquis Європейського Союзу',
+        'Перевірені механізми для реалізації міжнародних проєктів'
       ]
     },
 
     directions: {
-      badge: 'Наші пріоритети',
-      title: 'Напрями діяльності',
-      desc: 'Ключові сфери роботи фонду «ASPire» для стабілізації та розвитку сільського господарства.',
+      badge: 'Ключові напрямки',
+      title: 'Напрямки діяльності',
+      desc: 'Фокусуємося на трьох ключових напрямках, які охоплюють увесь спектр потреб агросектору — від підтримки окремих виробників до державних реформ.',
       items: [
         {
           id: 'dir-1',
-          title: 'Гуманітарна агро-допомога',
-          desc: 'Забезпечення фермерів сертифікованим насінням, добривами, засобами захисту рослин та паливом для посівних робіт.',
+          title: '1. Розвиток агроланцюгів доданої вартості (Value Chain Development)',
+          desc: 'Допомагаємо агропідприємствам ставати більш ефективними та прибутковими. Секторальна спеціалізація: зернові, олійні, картопля, ягоди, м\'ясо-молочний сектор, зберігання й переробка. Застосовуємо методологію системних змін (EMSMA).',
           icon: 'seedling'
         },
         {
           id: 'dir-2',
-          title: 'Відновлення зрошення та енергетики',
-          desc: 'Встановлення сонячних насосних станцій, крапельного зрошення та відновлення пошкоджених мереж водопостачання.',
+          title: '2. Політичні реформи та аналітика (Policy Reform & Research)',
+          desc: 'Співпрацюємо з державними інституціями для створення прозорого та інвестиційно привабливого середовища. Практична реалізація змін у сферах ринку землі, зрошення, аквакультури та насінництва, діджиталізація реєстрів.',
           icon: 'droplet'
         },
         {
           id: 'dir-3',
-          title: 'Гранти та мікрофінансування',
-          desc: 'Фінансова підтримка малого агробізнесу, гранти на купівлю обладнання та відновлення фермерських господарств.',
+          title: '3. Взаємодія громад і агробізнесу (Партнерство заради розвитку)',
+          desc: 'Розвиваємо умови для діалогу між агропідприємствами та територіальними громадами. Залучення жителів до прийняття рішень, підтримка жіночого підприємництва, реінтеграція ветеранів та інфраструктурний синергізм.',
           icon: 'coins'
-        },
-        {
-          id: 'dir-4',
-          title: 'Екологічне відновлення ґрунтів',
-          desc: 'Лабораторний аналіз ґрунтів, рекультивація виснажених земель та допомога у застосуванні відновлювального землеробства.',
-          icon: 'shield'
         }
       ]
     },
 
     projects: {
-      badge: 'Діючі програми',
-      title: 'Проєкти фонду',
-      desc: 'Практична допомога на місцях: реалізовані ініціативи та поточні операційні завдання.',
+      badge: 'Програми та Ініціативи',
+      title: 'Проєкти організації',
+      desc: 'Практична допомога та стратегічні проєкти впроваджувані ГО «Платформа агро рішень».',
       items: [
+        {
+          id: 'p-active-1',
+          title: '«Сприяння публічно-приватному діалогу між ОМС та агробізнесом»',
+          category: 'Діючий проєкт (серпень 2025 – лютий 2026)',
+          image: '/src/assets/community_farmers.jpg',
+          desc: 'Запровадження стійких механізмів публічно-приватного діалогу між органами місцевого самоврядування та аграрним бізнесом у Львівській, Харківській та Одеській областях за підтримки Фонду «Східна Європа».',
+          status: 'Діючий'
+        },
+        {
+          id: 'p-dev-1',
+          title: '«Інноваційні технології моніторингу ґрунтів (MRV)»',
+          category: 'В розробці',
+          image: '/src/assets/soil_testing_lab.jpg',
+          desc: 'Розробка технологій вимірювання, звітності та верифікації (MRV) для оцінки здоров\'я ґрунтів (вологоутримання, органічні речовини) та впровадження регенеративного землеробства.',
+          status: 'В розробці'
+        },
         {
           id: 'p-1',
           title: '«Посівна 2026: Порятунок врожаю»',
@@ -91,14 +144,6 @@ export const contentData = {
           image: '/src/assets/irrigation_solar.jpg',
           desc: 'Монтаж 40 автономних сонячних станцій для автоматизованого крапельного поливу полів південних областей.',
           status: 'Завершено II етап'
-        },
-        {
-          id: 'p-3',
-          title: '«Моніторинг ґрунтів та підтримка агрономів»',
-          category: 'Інновації',
-          image: '/src/assets/soil_testing_lab.jpg',
-          desc: 'Безкоштовне проведення експрес-аналізів ґрунту для 1 500 фермерів із видачею рекомендацій щодо удобрення.',
-          status: 'Діючий'
         }
       ]
     },
@@ -106,25 +151,25 @@ export const contentData = {
     contacts: {
       badge: 'Зв\'язатися з нами',
       title: 'Контакти',
-      desc: 'Маєте запитання, потребуєте допомоги або бажаєте стати партнером фонду? Напишіть нам або завітайте до офісу.',
+      desc: 'Готові до співпраці? Наш досвід — це ваша впевненість у реалізації проєктів будь-якої складності. Напишіть нам або завітайте до офісу.',
       phoneLabel: 'Телефон гарячої лінії',
-      phoneVal: '+380 (44) 555-01-99',
+      phoneVal: '+380 67 505 5627, +380 50 5726990',
       emailLabel: 'Електронна пошта',
-      emailVal: 'info@aspire-foundation.org',
+      emailVal: 'agrosplatform@gmail.com',
       addressLabel: 'Адреса офісу',
       addressVal: 'м. Київ, вул. Аграрна 14',
-      formNameLabel: 'Ваше ім’я або назва господарства',
+      formNameLabel: 'Ваше ім’я або назва господарства / організації',
       formNamePlaceholder: 'Іван Петренко',
       formPhoneLabel: 'Номер телефону',
       formPhonePlaceholder: '+380 50 123 45 67',
       formMsgLabel: 'Повідомлення / Суть звернення',
-      formMsgPlaceholder: 'Опишіть ваше запитання або необхідну допомогу...',
+      formMsgPlaceholder: 'Опишіть ваше запитання або пропозицію співпраці...',
       btnSubmit: 'Надіслати повідомлення'
     },
 
     modal: {
-      title: 'Підтримати фонд «ASPire»',
-      desc: 'Ваш внесок спрямовується на допомогу малим фермерським господарствам України.',
+      title: 'Підтримати ГО «Платформа агро рішень»',
+      desc: 'Ваш внесок спрямовується на допомогу агровиробникам та розвиток сільських громад України.',
       amountLabel: 'Сума благодійного внеску (грн)',
       nameLabel: 'ПІБ або Назва благодійника',
       namePlaceholder: 'Добродій',
@@ -132,87 +177,139 @@ export const contentData = {
     },
 
     footer: {
-      rights: '© 2026 Благодійний фонд «ASPire». Всі права захищено.'
+      rights: '© 2026 ГО «Платформа агро рішень» (ASPire). Всі права захищено.'
     }
   },
 
   en: {
     nav: [
-      { id: 'about', label: 'About Us', href: '#about' },
-      { id: 'directions', label: 'Activity Directions', href: '#directions' },
-      { id: 'projects', label: 'Projects', href: '#projects' },
-      { id: 'contacts', label: 'Contacts', href: '#contacts' }
+      { id: 'about', label: 'About Us', href: '/about' },
+      { id: 'directions', label: 'Activity Directions', href: '/directions' },
+      { id: 'projects', label: 'Projects', href: '/projects' },
+      { id: 'contacts', label: 'Contacts', href: '/contacts' }
     ],
 
+    mission: {
+      badge: 'Mission of NGO "Agro Solutions Platform"',
+      title: 'Our Strategic Vector & Mission',
+      primaryText: '"Promoting the sustainable development of Ukraine\'s agricultural sector through integration into European markets, modernization of state systems, and implementation of innovative technologies that ensure economic growth, social inclusion, and food security under current challenges."',
+      variants: [
+        {
+          title: 'Expertise & Partnership Focus',
+          text: '"Providing effective expert support to agricultural producers and Ukrainian state institutions in the process of EU integration, implementation of market reforms, and rural development based on advanced international standards."'
+        },
+        {
+          title: 'Concise Vector',
+          text: '"Comprehensive support for modernizing Ukraine\'s agricultural sector, promoting its successful integration into the EU, and ensuring inclusive economic development of rural areas on principles of transparency and innovation."'
+        }
+      ]
+    },
+
     hero: {
-      badge: 'ASPire Agro Platform',
-      title: 'Supporting Farmers & Rural Communities of Ukraine',
-      subtitle: 'ASPire Foundation unites farmers, agronomists, and international partners to deliver emergency seed assistance, irrigation rehabilitation, and food security.',
+      badge: 'ASPire',
+      title: 'NGO "Agro Solutions Platform"',
+      subtitle: 'Comprehensive support for agricultural producers, modernization of state systems, and facilitating Ukraine\'s successful EU integration.',
       btnSupport: 'Need Assistance',
-      btnDonate: 'Support Foundation',
-      btnLearnMore: 'About Us'
+      btnDonate: 'Support Organization',
+      btnLearnMore: 'Our Mission & About Us'
     },
 
     stats: [
-      { value: '45,000+', label: 'Farmers Supported' },
-      { value: '120+', label: 'Irrigation Systems Restored' },
-      { value: '850+ tons', label: 'Certified Seeds Delivered' },
-      { value: '18M UAH', label: 'Smallholder Grants Awarded' }
+      { value: '19,000+', label: 'Partner Agro-Enterprises' },
+      { value: '24', label: 'Regions of Ukraine Covered' },
+      { value: 'MinAgri', label: 'Key State Institution Partner' },
+      { value: 'EU Standards', label: 'GlobalGAP, GAEP, GMP' }
     ],
 
     about: {
       badge: 'About Organization',
-      title: 'Who We Are & What We Stand For',
-      desc: 'ASPire (Agro Solutions Platform) is a non-profit organization dedicated to empowering Ukrainian farmers. We deliver direct field aid, technical tools, and infrastructure support.',
+      title: 'Who We Are & Key Advantages',
+      desc: 'NGO "Agro Solutions Platform" is a Ukrainian non-profit organization established in 2025 as a reliable strategic partner for agricultural sector development, sustainable growth, and European integration. Our foundation rests on years of experience in agricultural project delivery, established infrastructure, and community trust.',
+      advantagesTitle: 'Why Choose Us?',
+      advantages: [
+        {
+          title: 'Scale & Reach',
+          desc: 'We operate across all regions of Ukraine, collaborating with over 19,000 agricultural enterprises.'
+        },
+        {
+          title: 'State Integration',
+          desc: 'Key partner of the Ministry of Agrarian Policy and Food of Ukraine, managing digital registries and implementing reforms.'
+        },
+        {
+          title: 'EU Integration Expertise',
+          desc: 'Ensuring compliance with EU standards (GlobalGAP, GAEP, GMP) for Ukrainian exporters.'
+        },
+        {
+          title: 'Social Responsibility',
+          desc: 'Active support for social inclusion, women in agriculture, and veteran reintegration programs.'
+        }
+      ],
+      competenciesTitle: 'Our Core Competencies',
+      competencies: [
+        'Value Chain Development (from crop cultivation and berries to processing and storage)',
+        'Policy Reform & Analytics (data-driven land market, irrigation, and aquaculture reforms)',
+        'Digitalization (managing complex state registries and product traceability platforms)',
+        'Comprehensive Compliance (transparency, anti-corruption policy, and data protection)'
+      ],
       points: [
-        'Direct targeted aid to family farms and smallholders',
-        'Transparent tracking of every charitable contribution',
-        'Deployment of precision farming and energy-efficient irrigation',
-        'Strategic partnership with international donor agencies'
+        'Direct cooperation with state institutions and local communities',
+        'Proven crisis management experience in wartime conditions',
+        'Deep understanding of European Union acquis and standards',
+        'Turnkey mechanisms for executing international aid projects'
       ]
     },
 
     directions: {
-      badge: 'Our Priorities',
+      badge: 'Key Operational Spheres',
       title: 'Activity Directions',
-      desc: 'Core operational spheres of ASPire Foundation focused on rural stabilization and agricultural growth.',
+      desc: 'We focus on three primary pillars covering the entire spectrum of agrarian sector needs — from local farmers to national policy reforms.',
       items: [
         {
           id: 'dir-1',
-          title: 'Humanitarian Agro-Relief',
-          desc: 'Delivering certified seeds, fertilizers, crop protection kits, and fuel for sowing operations.',
+          title: '1. Value Chain Development',
+          desc: 'Helping agricultural enterprises become more efficient and profitable. Sector specialization: grains, oilseeds, potatoes, berries, dairy/meat, storage, and processing. Powered by Market Systems Development (EMSMA).',
           icon: 'seedling'
         },
         {
           id: 'dir-2',
-          title: 'Irrigation & Clean Energy',
-          desc: 'Installing autonomous solar water pumping stations, drip networks, and restoring damaged water infrastructure.',
+          title: '2. Policy Reform & Research',
+          desc: 'Partnering with state institutions to create a transparent, predictable investment environment. Implementation of land market, irrigation, aquaculture, seed sector reforms, and digital registries.',
           icon: 'droplet'
         },
         {
           id: 'dir-3',
-          title: 'Grants & Micro-Financing',
-          desc: 'Providing direct financial support and equipment micro-grants for farm rehabilitation.',
+          title: '3. Community & Agribusiness Partnership',
+          desc: 'Fostering effective dialogue and shared economic growth between farms and local territorial communities. Inclusive governance, female entrepreneurship, veteran reintegration, and infrastructure synergy.',
           icon: 'coins'
-        },
-        {
-          id: 'dir-4',
-          title: 'Regenerative Soil Restoration',
-          desc: 'Conducting rapid soil diagnostic testing, land recultivation, and regenerative soil practices.',
-          icon: 'shield'
         }
       ]
     },
 
     projects: {
-      badge: 'Active Programs',
-      title: 'Foundation Projects',
-      desc: 'Practical field operations: completed initiatives and ongoing agricultural relief programs.',
+      badge: 'Programs & Initiatives',
+      title: 'Organization Projects',
+      desc: 'Practical field operations and strategic initiatives implemented by NGO "Agro Solutions Platform".',
       items: [
+        {
+          id: 'p-active-1',
+          title: '«Promoting Public-Private Dialogue between Municipalities & Agribusiness»',
+          category: 'Active Project (Aug 2025 – Feb 2026)',
+          image: '/src/assets/community_farmers.jpg',
+          desc: 'Establishing sustainable public-private dialogue mechanisms between rural local governments and agribusiness in Lviv, Kharkiv, and Odesa regions, supported by the East Europe Foundation.',
+          status: 'Active'
+        },
+        {
+          id: 'p-dev-1',
+          title: '«Innovative MRV Technologies for Soil Health»',
+          category: 'In Development',
+          image: '/src/assets/soil_testing_lab.jpg',
+          desc: 'Developing Measurement, Reporting, and Verification (MRV) tech for monitoring soil organic matter, moisture retention, and regenerative farming practices.',
+          status: 'In Development'
+        },
         {
           id: 'p-1',
           title: '«Spring Sowing 2026: Crop Rescue»',
-          category: 'Humanitarian Aid',
+          category: 'Humanitarian Relief',
           image: '/src/assets/community_farmers.jpg',
           desc: 'Delivering 500 tons of high-grade wheat and vegetable seeds to smallholders in affected regions.',
           status: 'In Progress'
@@ -224,14 +321,6 @@ export const contentData = {
           image: '/src/assets/irrigation_solar.jpg',
           desc: 'Installing 40 off-grid solar pumping hubs for automated drip irrigation across southern fields.',
           status: 'Phase II Complete'
-        },
-        {
-          id: 'p-3',
-          title: '«Soil Diagnostics & Agronomy Support»',
-          category: 'Innovation',
-          image: '/src/assets/soil_testing_lab.jpg',
-          desc: 'Providing free mobile soil lab testing and field nutrition advisory for 1,500 farmers.',
-          status: 'Active'
         }
       ]
     },
@@ -239,33 +328,33 @@ export const contentData = {
     contacts: {
       badge: 'Get In Touch',
       title: 'Contacts',
-      desc: 'Have questions, need agricultural assistance, or want to partner with ASPire Foundation? Contact our team.',
+      desc: 'Ready for cooperation? Our experience is your confidence in project success. Write to us or visit our headquarters.',
       phoneLabel: 'Hotline Telephone',
-      phoneVal: '+380 (44) 555-01-99',
+      phoneVal: '+380 67 505 5627, +380 50 5726990',
       emailLabel: 'Direct Email',
-      emailVal: 'info@aspire-foundation.org',
+      emailVal: 'agrosplatform@gmail.com',
       addressLabel: 'Headquarters Address',
       addressVal: 'Kyiv, Agrarna St. 14',
-      formNameLabel: 'Your Name or Farm Name',
+      formNameLabel: 'Your Name or Farm/Organization Name',
       formNamePlaceholder: 'John Doe',
       formPhoneLabel: 'Phone Number',
       formPhonePlaceholder: '+380 50 123 45 67',
       formMsgLabel: 'Message / Inquiry Details',
-      formMsgPlaceholder: 'Describe your request or assistance needed...',
+      formMsgPlaceholder: 'Describe your request or partnership proposal...',
       btnSubmit: 'Send Message'
     },
 
     modal: {
-      title: 'Support ASPire Foundation',
-      desc: 'Your contribution directly empowers smallholder farming families across Ukraine.',
-      amountLabel: 'Donation Amount (UAH)',
+      title: 'Support NGO "Agro Solutions Platform"',
+      desc: 'Your contribution empowers agricultural producers and rural communities across Ukraine.',
+      amountLabel: 'Contribution Amount (UAH)',
       nameLabel: 'Donor Name / Organization',
       namePlaceholder: 'Jane Doe',
       btnConfirm: 'Complete Contribution ➔'
     },
 
     footer: {
-      rights: '© 2026 ASPire Foundation. All rights reserved.'
+      rights: '© 2026 NGO "Agro Solutions Platform" (ASPire). All rights reserved.'
     }
   }
 };

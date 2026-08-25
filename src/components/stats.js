@@ -7,15 +7,17 @@ export function renderStats(stats) {
   if (!container) return;
 
   container.innerHTML = `
-    <section class="stats-strip">
-      <div class="container stats-grid">
-        ${stats.map(s => `
-          <div>
-            <div class="stat-value">${s.value}</div>
-            <div class="stat-label">${s.label}</div>
-          </div>
-        `).join('')}
+    <div class="stats-strip">
+      <div class="container">
+        <div class="stats-grid">
+          ${stats.map(s => `
+            <div class="stat-item">
+              <div class="stat-value">${s.value}</div>
+              <div class="stat-label">${s.label}</div>
+            </div>
+          `).join('')}
+        </div>
       </div>
-    </section>
+    </div>
   `;
 }
