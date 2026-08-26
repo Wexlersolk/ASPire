@@ -57,8 +57,8 @@ body {
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Wix Madefor Display', Arial, sans-serif;
   color: #0a0a0a;
-  line-height: 1.15;
-  font-weight: 800;
+  line-height: 1.2;
+  font-weight: 700;
 }
 
 p {
@@ -83,37 +83,40 @@ a {
 ———————————————————————————— */
 .section-label {
   display: inline-block;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: #21523E;
+  letter-spacing: 0.08em;
+  color: #0a0a0a;
+  background: var(--color-accent, #F7BD3E);
+  padding: 4px 12px;
+  border-radius: 6px;
   margin-bottom: 14px;
 }
 
 .section-title-xl {
-  font-size: 54px;
-  font-weight: 800;
+  font-size: 36px;
+  font-weight: 700;
   color: #0a0a0a;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
-  margin-bottom: 20px;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  margin-bottom: 18px;
 }
 
 .section-title-lg {
-  font-size: 42px;
-  font-weight: 800;
+  font-size: 28px;
+  font-weight: 700;
   color: #0a0a0a;
-  line-height: 1.15;
-  letter-spacing: -0.015em;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
   margin-bottom: 16px;
 }
 
 .section-title-md {
-  font-size: 30px;
-  font-weight: 800;
+  font-size: 22px;
+  font-weight: 700;
   color: #0a0a0a;
-  line-height: 1.2;
+  line-height: 1.3;
   margin-bottom: 12px;
 }
 
@@ -412,11 +415,11 @@ a {
   flex-shrink: 0;
 }
 .hero-title-ngo {
-  font-size: 54px;
-  font-weight: 800;
+  font-size: 38px;
+  font-weight: 700;
   color: #0a0a0a;
-  line-height: 1.1;
-  letter-spacing: -0.025em;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
   margin-bottom: 20px;
 }
 .hero-subtitle-ngo {
@@ -1083,15 +1086,17 @@ a {
 .contact-info-item { }
 .contact-info-label {
   font-size: 14px;
-  font-weight: 500;
-  color: #aeaeae;
-  margin-bottom: 4px;
+  font-weight: 600;
+  color: #646464;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
 }
 .contact-info-val {
-  font-size: 24px;
-  font-weight: 800;
+  font-size: 18px;
+  font-weight: 700;
   color: #0a0a0a;
-  line-height: 1.15;
+  line-height: 1.4;
 }
 .contact-info-val a {
   color: inherit;
@@ -1144,16 +1149,19 @@ a {
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: #F7BD3E;
+  color: #0a0a0a;
+  background: var(--color-accent, #F7BD3E);
+  padding: 4px 12px;
+  border-radius: 6px;
   margin-bottom: 16px;
-  display: block;
+  display: inline-block;
 }
 .page-banner-title {
-  font-size: 52px;
-  font-weight: 800;
+  font-size: 36px;
+  font-weight: 700;
   color: #fff;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
   margin-bottom: 20px;
 }
 .page-banner-desc {
@@ -1221,11 +1229,11 @@ a {
   color: #F7BD3E;
 }
 .footer-col-title {
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #fff;
+  color: var(--color-accent, #F7BD3E);
   margin-bottom: 20px;
 }
 .footer-nav-list {
@@ -1325,11 +1333,11 @@ a {
   margin-bottom: 14px;
 }
 .section-title {
-  font-size: 40px;
-  font-weight: 800;
+  font-size: 28px;
+  font-weight: 700;
   color: #0a0a0a;
-  line-height: 1.15;
-  letter-spacing: -0.015em;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
 }
 .section-desc {
   font-size: 16px;

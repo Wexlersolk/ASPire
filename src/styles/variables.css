@@ -1,19 +1,32 @@
 /* ==========================================================================
-   ASPire CSS Variables
+   ASPire CSS Variables & Design Tokens
+   Site Colors (Max 3 Main Colors System):
+   1. Primary Brand: #21523E (Forest Green)
+   2. Accent Color:  #F7BD3E (Golden Yellow)
+   3. Neutral Dark:  #0a0a0a (Deep Dark Neutral)
    ========================================================================== */
 
 :root {
-  --color-forest-green: #21523E;
-  --color-golden-yellow: #F7BD3E;
-  --color-golden-hover: #e5ab2b;
-  --color-navy-blue: #0a0a0a;
-  --color-charcoal-gray: #646464;
+  /* 3 Main Site Colors */
+  --color-primary: #21523E;
+  --color-accent: #F7BD3E;
+  --color-accent-hover: #e5ab2b;
+  --color-neutral: #0a0a0a;
+
+  /* Legacy alias aliases mapped to 3 main colors */
+  --color-forest-green: var(--color-primary);
+  --color-golden-yellow: var(--color-accent);
+  --color-golden-hover: var(--color-accent-hover);
+  --color-navy-blue: var(--color-neutral);
+
+  /* Backgrounds & Text neutrals */
+  --color-text-dark: #0a0a0a;
+  --color-text-muted: #646464;
   --color-bg-white: #FFFFFF;
   --color-bg-light: #f6f6f6;
-  --color-mint-green: #edf5f0;
-  --color-light-yellow: #FDF3D4;
-  --color-sky-blue: #C5E0F4;
   --color-border: #ebebeb;
+
+  /* Typography & Layout */
   --font-heading: 'Wix Madefor Display', Arial, sans-serif;
   --font-body: 'Wix Madefor Display', Arial, sans-serif;
   --max-width-container: 1440px;
