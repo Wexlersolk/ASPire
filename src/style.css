@@ -384,6 +384,7 @@ h1, h2, h3, h4 {
   color: var(--color-text-muted);
   font-size: 0.92rem;
   margin-bottom: 1rem;
+  white-space: pre-line;
 }
 
 .project-status {

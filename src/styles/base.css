@@ -914,6 +914,7 @@ a {
   line-height: 1.6;
   flex-grow: 1;
   margin-bottom: 20px;
+  white-space: pre-line;
 }
 .project-badge {
   align-self: flex-start;

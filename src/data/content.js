@@ -111,15 +111,15 @@ export const contentData = {
     projects: {
       badge: 'Програми та Ініціативи',
       title: 'Проєкти організації',
-      desc: 'Проєкт «Агро-діалог: розвиток партнерства між органами місцевого самоврядування та аграрним бізнесом для сталого відновлення громад» реалізується ГО «ПЛАТФОРМА АГРО РІШЕНЬ» в межах проєкту «Фенікс: Сила спільнот», що впроваджується Фондом Східна Європа за фінансової підтримки Європейського Союзу.',
+      desc: 'Практична допомога та стратегічні проєкти впроваджувані ГО «Платформа агро рішень».',
       btnAll: 'Всі проєкти',
       items: [
         {
           id: 'p-active-1',
-          title: '«Агро-діалог: розвиток партнерства між ОМС та аграрним бізнесом»',
-          category: 'Діючий проєкт (Фенікс: Сила спільнот)',
+          title: '«Сприяння публічно-приватному діалогу між ОМС та агробізнесом»',
+          category: 'Діючий проєкт (серпень 2025 – лютий 2026)',
           image: 'https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&q=80&w=800',
-          desc: 'Проєкт «Агро-діалог: розвиток партнерства між органами місцевого самоврядування та аграрним бізнесом для сталого відновлення громад» реалізується ГО «ПЛАТФОРМА АГРО РІШЕНЬ» в межах проєкту «Фенікс: Сила спільнот», що впроваджується Фондом Східна Європа за фінансової підтримки Європейського Союзу.',
+          desc: 'Мета проєкту: Сприяти запровадженню стійких механізмів публічно-приватного діалогу між органами місцевого самоврядування сільських територій та аграрним бізнесом. Діяльність базується на принципах партнерства, прозорості та інклюзивності задля сталого відновлення та розвитку громад у трьох пілотних областях України — Львівській, Харківській та Одеській.\n\n«Проєкт «Агро-діалог: розвиток партнерства між органами місцевого самоврядування та аграрним бізнесом для сталого відновлення громад» реалізується ГО «ПЛАТФОРМА АГРО РІШЕНЬ» в межах проєкту «Фенікс: Сила спільнот», що впроваджується Фондом Східна Європа за фінансової підтримки Європейського Союзу».',
           status: 'Діючий'
         },
         {
@@ -163,7 +163,7 @@ export const contentData = {
     },
 
     footer: {
-      orgDesc: 'Проєкт «Агро-діалог: розвиток партнерства між органами місцевого самоврядування та аграрним бізнесом для сталого відновлення громад» реалізується ГО «ПЛАТФОРМА АГРО РІШЕНЬ» в межах проєкту «Фенікс: Сила спільнот», що впроваджується Фондом Східна Європа за фінансової підтримки Європейського Союзу.',
+      orgDesc: 'Неприбуткова громадська організація, заснована у 2025 році для системної підтримки агровиробників, модернізації державних систем та забезпечення євроінтеграції України.',
       navTitle: 'Навігація',
       contactsTitle: 'Контакти',
       phoneLabel: 'Телефон:',
@@ -278,15 +278,15 @@ export const contentData = {
     projects: {
       badge: 'Programs & Initiatives',
       title: 'Organization Projects',
-      desc: 'The project "Agro-dialogue: developing partnership between local self-government bodies and agrarian business for sustainable community recovery" is implemented by NGO "AGRO SOLUTIONS PLATFORM" within the project "Phoenix: Power of Communities", implemented by East Europe Foundation with financial support from the European Union.',
+      desc: 'Practical field operations and strategic initiatives implemented by NGO "Agro Solutions Platform".',
       btnAll: 'All Projects',
       items: [
         {
           id: 'p-active-1',
-          title: '«Agro-Dialogue: Municipalities & Agribusiness Partnership»',
-          category: 'Active Project (Phoenix: Power of Communities)',
+          title: '«Promoting Public-Private Dialogue between Municipalities & Agribusiness»',
+          category: 'Active Project (Aug 2025 – Feb 2026)',
           image: 'https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&q=80&w=800',
-          desc: 'The project "Agro-dialogue: developing partnership between local self-government bodies and agrarian business for sustainable community recovery" is implemented by NGO "AGRO SOLUTIONS PLATFORM" within the project "Phoenix: Power of Communities", implemented by East Europe Foundation with financial support from the European Union.',
+          desc: 'Project goal: Promote the establishment of sustainable public-private dialogue mechanisms between rural local self-government bodies and agrarian business. Activities are based on principles of partnership, transparency, and inclusiveness for sustainable community recovery and development in three pilot regions of Ukraine — Lviv, Kharkiv, and Odesa.\n\n"The project \'Agro-dialogue: developing partnership between local self-government bodies and agrarian business for sustainable community recovery\' is implemented by NGO \'AGRO SOLUTIONS PLATFORM\' within the project \'Phoenix: Power of Communities\', implemented by East Europe Foundation with financial support from the European Union."',
           status: 'Active'
         },
         {
@@ -330,7 +330,7 @@ export const contentData = {
     },
 
     footer: {
-      orgDesc: 'The project "Agro-dialogue: developing partnership between local self-government bodies and agrarian business for sustainable community recovery" is implemented by NGO "AGRO SOLUTIONS PLATFORM" within the project "Phoenix: Power of Communities", implemented by East Europe Foundation with financial support from the European Union.',
+      orgDesc: 'Non-profit non-governmental organization established in 2025 for systemic support of agricultural producers, state systems modernization, and facilitating Ukraine\'s EU integration.',
       navTitle: 'Navigation',
       contactsTitle: 'Contacts',
       phoneLabel: 'Phone:',
