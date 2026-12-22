@@ -56,11 +56,7 @@ export function renderFooter(navLinks, footerDict, onNavigate) {
         <div class="footer-bottom-bar">
           <div class="footer-rights">${f.rights || ''}</div>
           <div class="footer-socials">
-            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
-            <span>•</span>
-            <a href="https://telegram.org" target="_blank" rel="noopener" aria-label="Telegram">Telegram</a>
-            <span>•</span>
-            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+            <a href="https://www.facebook.com/AgroSolutionsPlatform" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
           </div>
         </div>
       </div>
